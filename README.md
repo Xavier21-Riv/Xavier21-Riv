@@ -46,7 +46,7 @@ I love to learn and build something new, productive, innovative and creative.
 
 	
 </span>
-
+<!--
 <h4> My socials </h4>
 <a href="">
   <img src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white">
@@ -57,18 +57,18 @@ I love to learn and build something new, productive, innovative and creative.
 <a href="">
   <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=whit">
   </a>
-
+<!--
 <h2>Github Stats:</h2>
-
+<!--
 [![](https://github-readme-stats.vercel.app/api?username=Xavier21-Riv&show_icons=true&theme=tokyonight&hide_border=true&locale=en)](https://github.com/Xavier21-Riv)
 [![](https://github-readme-streak-stats.herokuapp.com/?user=Xavier21-Riv&theme=material-palenight)](https://github.com/Xavier21-Riv)
 </div>
-
+<!--
 <p align="center">
   <img src="https://raw.githubusercontent.com/Xavier21-Riv/Xavier21-Riv/output/github-contribution-grid-snake.svg"
        alt="GitHub Contribution Snake" />
 </p>
-
+-->
 
 
 
